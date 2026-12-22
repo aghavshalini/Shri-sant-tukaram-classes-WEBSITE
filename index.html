@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shri Sant Tukaram Classes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Shri Sant Tukaram Classes</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="about"></section>
+<section id="home">
+
+    <p class="hero-label">WELCOME TO</p>
+
+    <h1>Shri Sant Tukaram Classes</h1>
+
+    <h2>Learn Better, Grow Better!</h2>
+
+    <p>
+        Quality Education with Simple and Effective Teaching.
+    </p>
+
+    <p>
+        Classes for School, Junior College and Engineering Students.
+    </p>
+
+    <button onclick="showMessage()">Enquire Now</button>
+
+</section>
+
+
+<section id="about">
+
+    <h2>About Our Teacher</h2>
+
+    <div class="teacher-card">
+
+        <div class="teacher-icon">BA</div>
+
+        <h3>Prof. Bharat Aghav</h3>
+
+        <p class="teacher-qualification">
+            M.Sc. Mathematics | B.Ed.
+        </p>
+
+        <div class="teacher-divider"></div>
+
+        <p>
+            Dedicated to providing quality education
+            with simple and effective teaching methods.
+        </p>
+
+        <p class="teacher-experience">
+            Building strong foundations for students.
+        </p>
+
+    </div>
+
+</section>
+    
+        
+
+<section id="courses">
+    <h2>Our Courses</h2>
+    <p class="course-intro">Quality Education for Every Student</p>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3>School Education</h3>
+            <p>8th, 9th and 10th Standard</p>
+            <p>Strong foundation for school students.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Higher Secondary</h3>
+            <p>11th and 12th Standard</p>
+            <p>Focused learning for higher secondary students.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Engineering Mathematics</h3>
+            <p>M1, M2 and M3</p>
+            <p>Simple and effective teaching for engineering students.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Our Subjects</h3>
+            <p>Mathematics, Science and English</p>
+            <p>Medium: Marathi and Semi-English</p>
+        </div>
+
+    </div>
+</section>
+
+
+    
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Online Classes Available Through Google Meet.</p>
+
+    <p>Sai Road, Infront of SBI Bank, Latur</p>
+
+    <h3>Contact on WhatsApp</h3>
+
+    <a href="https://wa.me/917875772736" target="_blank">
+        <button type="button">WhatsApp - 7875772736</button>
+    </a>
+
+    <a href="https://wa.me/919209621885" target="_blank">
+        <button type="button">WhatsApp - 9209621885</button>
+    </a>
+
+    <h3>Admission Enquiry</h3>
+
+   <form id="admissionForm">
+
+    <p>
+        <input type="text" name="student_name" placeholder="Student Name" required>
+    </p>
+
+    <p>
+        <input type="text" name="student_class" placeholder="Class" required>
+    </p>
+
+    <p>
+        <input type="tel" name="student_mobile" placeholder="Student Mobile No" required>
+    </p>
+
+    <p>
+        <input type="tel" name="parent_mobile" placeholder="Parent Mobile No" required>
+    </p>
+
+    <p>
+        <input type="text" name="subject" placeholder="Subject Names" required>
+    </p>
+
+    <button type="submit">Submit Enquiry</button>
+
+</form>
+</section>
+
+    <footer>
+        <p>© 2026 Shri Sant Tukaram Classes. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+<script src="script.js"></script>
+
+/* Courses Card Layout */
+
+.course-intro {
+    color: #455b59;
+    margin-bottom: 35px;
+    font-size: 18px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.course-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 18px;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+.course-card h3 {
+    color: #126b68;
+    margin: 0 0 18px;
+    font-size: 23px;
+}
+
+.course-card p {
+    color: #455b59;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+}

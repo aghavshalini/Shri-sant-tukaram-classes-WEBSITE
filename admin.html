@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Shri Sant Tukaram Classes</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <div class="admin-header">
+        <div class="header-content">
+            <h1>Shri Sant Tukaram Classes</h1>
+            <p>Admin Dashboard | Manage Student Enquiries</p>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">
+            Logout
+        </button>
+    </div>
+
+    <h3>All Student Enquiries</h3>
+    
+<div class="dashboard-card">
+    <h3>Total Enquiries</h3>
+    <h2 id="totalEnquiries">0</h2>
+</div>
+
+<div class="dashboard-card">
+    <h3>Admin Panel</h3>
+    <h2>Active</h2>
+</div>
+<div class="dashboard-card">
+    <h3>New Enquiries</h3>
+    <h2 id="newEnquiries">0</h2>
+</div>
+
+<div class="dashboard-card">
+    <h3>Pending Enquiries</h3>
+    <h2 id="pendingEnquiries">0</h2>
+</div>
+
+<div class="dashboard-card">
+    <h3>Contacted Enquiries</h3>
+    <h2 id="contactedEnquiries">0</h2>
+</div>
+
+<div class="toolbar">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search student name..."
+    >
+
+    <input
+    type="date"
+    id="dateFilter"
+    onchange="loadEnquiries()"
+>
+<button onclick="clearDateFilter()">Clear Date</button>
+
+    <button class="refresh-btn" onclick="loadEnquiries()">
+        Refresh Enquiries
+    </button>
+
+    <button class="export-btn" onclick="exportEnquiries()">
+    Export to CSV
+</button>
+
+</div>
+
+<table border="1" cellpadding="10">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Student Name</th>
+            <th>Class</th>
+            <th>Student Mobile</th>
+            <th>Parent Mobile</th>
+            <th>Subject</th>
+            <th>Edit</th>
+            <th>Status</th>
+            <th>Enquiry Date</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody id="enquiryTable">
+    </tbody>
+</table>
+<script>
+    if (!sessionStorage.getItem("adminToken")) {
+        window.location.href = "login.html";
+    }
+</script>
+
+<script src="admin.js"></script>
+</body>
+</html>
+
