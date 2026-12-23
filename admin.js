@@ -151,18 +151,19 @@ const response = await fetch("https://shri-sant-tukaram-backend.onrender.com/adm
 
         const parentMobile = prompt("Enter Parent Mobile:", student.parent_mobile);
         if (parentMobile === null) return;
-        if (
-    name.trim() === "" ||
-    studentClass.trim() === "" ||
-    studentMobile.trim() === "" ||
-    parentMobile.trim() === "" ||
-    subject.trim() === ""
-) {
-    alert("Please fill all fields!");
-    return;
-}
-
         const subject = prompt("Enter Subject:", student.subject);
+        if (subject === null) return;
+
+        if (
+            name.trim() === "" ||
+            studentClass.trim() === "" ||
+            studentMobile.trim() === "" ||
+            parentMobile.trim() === "" ||
+            subject.trim() === ""
+        ) {
+            alert("Please fill all fields!");
+            return;
+        }
         if (subject === null) return;
 
         const updateResponse = await fetch(
