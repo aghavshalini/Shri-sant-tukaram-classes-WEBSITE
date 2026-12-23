@@ -9,8 +9,7 @@ async function loadEnquiries() {
     document.getElementById("enquiryTable").innerHTML = "";
 
     try {
-        const response = await fetch("http://127.0.0.1:8000/admissions", {
-            headers: {
+const response = await fetch("https://shri-sant-tukaram-backend.onrender.com/admissions", {            headers: {
                 "Authorization": `Bearer ${token}`
             }
         });
@@ -101,8 +100,7 @@ const confirmDelete = confirm(`Are you sure you want to delete enquiry ID: ${id}
 
     try {
         const response = await fetch(
-            `http://127.0.0.1:8000/admissions/${id}`,
-            {
+`https://shri-sant-tukaram-backend.onrender.com/admissions/${id}`,            {
                 method: "DELETE",
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -126,8 +124,7 @@ async function editEnquiry(id) {
     const token = sessionStorage.getItem("adminToken");
 
     try {
-        const response = await fetch("http://127.0.0.1:8000/admissions", {
-            headers: {
+const response = await fetch("https://shri-sant-tukaram-backend.onrender.com/admissions", {            headers: {
                 "Authorization": `Bearer ${token}`
             }
         });
@@ -169,8 +166,7 @@ async function editEnquiry(id) {
         if (subject === null) return;
 
         const updateResponse = await fetch(
-            `http://127.0.0.1:8000/admissions/${id}`,
-            {
+`https://shri-sant-tukaram-backend.onrender.com/admissions/${id}`,            {
                 method: "PUT",
                 headers: {
                     "Content-Type": "application/json",
@@ -203,8 +199,7 @@ async function updateStatus(id, status) {
 
     try {
         const response = await fetch(
-            `http://127.0.0.1:8000/admissions/${id}/status?status=${status}`,
-            {
+`https://shri-sant-tukaram-backend.onrender.com/admissions/${id}/status?status=${status}`,            {
                 method: "PATCH",
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -228,8 +223,7 @@ async function exportEnquiries() {
     const token = sessionStorage.getItem("adminToken");
 
     try {
-        const response = await fetch("http://127.0.0.1:8000/admissions", {
-            headers: {
+const response = await fetch("https://shri-sant-tukaram-backend.onrender.com/admissions", {            headers: {
                 "Authorization": `Bearer ${token}`
             }
         });
