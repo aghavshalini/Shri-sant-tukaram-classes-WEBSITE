@@ -22,8 +22,7 @@ if (
     alert("Please enter valid 10-digit mobile numbers!");
     return;
 }
-    const response = await fetch("http://127.0.0.1:8000/admission", {
-        method: "POST",
+const response = await fetch("https://shri-sant-tukaram-backend.onrender.com/admission", {        method: "POST",
         headers: {
             "Content-Type": "application/json"
         },
