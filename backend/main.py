@@ -43,7 +43,9 @@ load_dotenv()
 app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "https://shri-sant-tukaram-classes-website-1.onrender.com"
+    ],
     allow_methods=["*"],
     allow_headers=["*"]
 )
@@ -114,13 +116,6 @@ def get_admissions(
 ):
     return db.query(models.StudentEnquiry).all()
 
-
-@app.get("/admissions")
-def get_admissions(
-    db: Session = Depends(get_db),
-    current_admin: dict = Depends(get_current_admin)
-):
-    return db.query(models.StudentEnquiry).all()
     
 @app.delete("/admissions/{enquiry_id}")
 def delete_admission(
