@@ -6,9 +6,8 @@ from datetime import datetime, timedelta, timezone
 
 load_dotenv()
 SECRET_KEY = os.getenv("SECRET_KEY")
-print("SECRET KEY LOADED:", bool(SECRET_KEY))
+
 ALGORITHM = "HS256"
-print("ALGORITHM:", ALGORITHM)
 
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
